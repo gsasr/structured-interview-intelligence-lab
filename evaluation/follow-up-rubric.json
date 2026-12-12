@@ -1,0 +1,81 @@
+{
+  "S02": {
+    "control": [
+      [
+        "rotina",
+        "frequência",
+        "periodicidade",
+        "acompanh",
+        "monitor",
+        "controle"
+      ],
+      [
+        "quem",
+        "respons",
+        "frequência",
+        "periodicidade",
+        "como"
+      ]
+    ]
+  },
+  "S04": {
+    "conversion": [
+      [
+        "convers"
+      ],
+      [
+        "cálcul",
+        "janela",
+        "numerador",
+        "denominador",
+        "período",
+        "base",
+        "calcul"
+      ]
+    ]
+  },
+  "S05": {
+    "change": [
+      [
+        "escopo",
+        "mudança"
+      ],
+      [
+        "registr",
+        "document",
+        "onde",
+        "ata"
+      ]
+    ]
+  },
+  "S06": {
+    "owner": [
+      [
+        "respons",
+        "quem"
+      ],
+      [
+        "onboarding",
+        "etapa",
+        "tarefa",
+        "piloto"
+      ]
+    ]
+  },
+  "S08": {
+    "stage": [
+      [
+        "proposta",
+        "funil",
+        "etapa"
+      ],
+      [
+        "condição",
+        "avanç",
+        "critério",
+        "passar",
+        "mudar"
+      ]
+    ]
+  }
+}

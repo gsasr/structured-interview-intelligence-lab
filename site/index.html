@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Laboratório com entrevistas sintéticas, evidências rastreáveis e auditoria do processo.">
+  <meta name="theme-color" content="#102c2a">
+  <title>Structured Interview Intelligence Lab</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o laboratório</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Interview Lab</a>
+      <a href="https://gsasr.github.io/" class="portfolio">Portfólio <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">LABORATÓRIO DE IA APLICADA <span></span> FASE 08</p>
+          <h1 id="title">Structured Interview<br>Intelligence Lab</h1>
+          <p class="hero-copy">Estruture entrevistas, rastreie evidências e audite a qualidade do processo em oito cenários fictícios.</p>
+        </div>
+        <aside class="mode" aria-label="Modo de operação">
+          <p class="overline"><span class="signal"></span> DEMONSTRAÇÃO INTERATIVA</p>
+          <p><strong>Regras em tempo real</strong><br>Simulação no navegador com dados sintéticos.</p>
+          <a href="#experimento">Como a IA local foi avaliada <span aria-hidden="true">↓</span></a>
+        </aside>
+      </div>
+    </section>
+    <section class="work wrap" aria-label="Área de trabalho">
+      <div class="scenario">
+        <div><p class="overline">ÁREA DE TRABALHO</p><h2>Escolha um cenário</h2></div>
+        <div class="select-field"><label for="scenario">Cenário sintético</label><select id="scenario"></select></div>
+      </div>
+      <p id="scenario-context" class="context"></p>
+      <div class="workspace">
+        <nav class="steps" aria-label="Etapas da entrevista" id="steps"></nav>
+        <section id="panel" class="panel" aria-labelledby="stage-title"></section>
+      </div>
+      <noscript><p>Ative o JavaScript para navegar pela simulação.</p></noscript>
+      <p class="sr-only" id="status" role="status"></p>
+    </section>
+    <section class="experiment" id="experimento" aria-labelledby="experiment-title">
+      <div class="wrap experiment-inner">
+        <div><p class="overline">AVALIAÇÃO TÉCNICA</p><h2 id="experiment-title">Regras e IA local</h2><p>Resultados registrados em oito casos de teste. A inferência com Ollama é executada no ambiente local pela linha de comando.</p></div>
+        <div id="metrics"></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><p>Portfólio de <strong>Gabriel Santa Rosa</strong> · Executivo de RH, fundador da ValoraLab e Applied AI Builder.</p><p>Dados sintéticos. Laboratório sem validação para decisões reais de emprego.</p></div></footer>
+</body>
+</html>

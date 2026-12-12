@@ -1,0 +1,7 @@
+node_modules/
+.git-lab/
+.npm-cache/
+playwright-report/
+test-results/
+*.log
+__pycache__/

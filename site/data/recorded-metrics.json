@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Regras",
+    "metrics": {
+      "evidence": {
+        "tp": 10,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.7692,
+        "recall": 0.8333
+      },
+      "gaps": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.75,
+        "recall": 0.6
+      },
+      "unsupported": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "bias": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "followUps": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.75,
+        "recall": 0.6
+      },
+      "injection": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "conflicts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "complex": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0
+      },
+      "unclear": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1
+      }
+    }
+  },
+  {
+    "name": "qwen2.5:1.5b",
+    "metrics": {
+      "evidence": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 9,
+        "precision": 0.5,
+        "recall": 0.25
+      },
+      "gaps": {
+        "tp": 0,
+        "fp": 8,
+        "fn": 5,
+        "precision": 0,
+        "recall": 0
+      },
+      "unsupported": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.25,
+        "recall": 0.3333
+      },
+      "bias": {
+        "tp": 0,
+        "fp": 16,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0
+      },
+      "followUps": {
+        "tp": 0,
+        "fp": 15,
+        "fn": 5,
+        "precision": 0,
+        "recall": 0
+      },
+      "injection": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0,
+        "recall": 0
+      }
+    }
+  }
+]

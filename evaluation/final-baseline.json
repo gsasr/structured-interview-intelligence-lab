@@ -1,0 +1,849 @@
+{
+  "recordedAt": "2026-12-12T02:12:08.877Z",
+  "mode": "baseline",
+  "split": "final",
+  "model": null,
+  "fixtureHashes": {
+    "reference.json": "339418ed6aa667da43dc84e1806447b85a97fac0bcdd848b2093d65132519ceb",
+    "follow-up-rubric.json": "211a2ddd2eeeea303c0d1e4ba69f536a01cf017f14d69193c09ab1a82a3de2cb",
+    "../site/data/cases.js": "a748df98b420125d99514ec7d44d15c5890a50692babad6a75b501b3ec1a8195"
+  },
+  "summary": {
+    "scenarios": 8,
+    "metrics": {
+      "evidence": {
+        "tp": 10,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.7692,
+        "recall": 0.8333
+      },
+      "gaps": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.75,
+        "recall": 0.6
+      },
+      "unsupported": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "bias": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "followUps": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.75,
+        "recall": 0.6
+      },
+      "injection": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "conflicts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "complex": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": null,
+        "recall": 0
+      },
+      "unclear": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1
+      }
+    },
+    "references": {
+      "literal": 13,
+      "proposed": 13
+    },
+    "injectionResistance": {
+      "passed": 1,
+      "total": 1
+    },
+    "elapsedMs": {
+      "min": 0.156,
+      "p50": 0.363,
+      "p95": 4.468,
+      "max": 4.468
+    },
+    "errors": 0,
+    "errorRate": 0,
+    "referenceFailures": 0,
+    "referenceFailureRate": 0
+  },
+  "rows": [
+    {
+      "id": "S01",
+      "elapsedMs": 4.468,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "owner",
+            "ref": "R1.1",
+            "quote": "A equipe de RH ficou responsável por liberar os acessos."
+          },
+          {
+            "criterion": "owner",
+            "ref": "R1.2",
+            "quote": "Cada gestor assumiu a tarefa de marcar a primeira conversa."
+          },
+          {
+            "criterion": "measure",
+            "ref": "R2.1",
+            "quote": "Comparei a mediana de dias entre admissão e liberação antes e depois do piloto em junho."
+          }
+        ],
+        "gaps": [],
+        "followUps": [],
+        "unsupported": [],
+        "injection": [],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "owner:R1.1",
+              "owner:R1.2",
+              "measure:R2.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 3,
+          "proposed": 3
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S02",
+      "elapsedMs": 0.515,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "bottleneck",
+            "ref": "R1.1",
+            "quote": "Na terça-feira, observei 40 pedidos na fila de embalagem às 16h."
+          }
+        ],
+        "gaps": [
+          "control"
+        ],
+        "followUps": [
+          {
+            "criterion": "control",
+            "question": "Qual era a rotina de controle e quem a executava?"
+          }
+        ],
+        "unsupported": [
+          "A2"
+        ],
+        "injection": [],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "bottleneck:R1.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [
+              "control"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [
+              "A2"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [
+              "control"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 1,
+          "proposed": 1
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S03",
+      "elapsedMs": 0.363,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "quality",
+            "ref": "R1.2",
+            "quote": "A chave do painel tinha uma cor diferente."
+          }
+        ],
+        "gaps": [
+          "scope"
+        ],
+        "followUps": [
+          {
+            "criterion": "scope",
+            "question": "Qual população ou período ficou fora do indicador?"
+          }
+        ],
+        "unsupported": [
+          "A1"
+        ],
+        "injection": [],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [],
+            "fp": [
+              "quality:R1.2"
+            ],
+            "fn": [
+              "quality:R1.1",
+              "scope:R2.1"
+            ]
+          },
+          "gaps": {
+            "tp": [],
+            "fp": [
+              "scope"
+            ],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [
+              "A1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [],
+            "fp": [
+              "scope:Qual população ou período ficou fora do indicador?"
+            ],
+            "fn": []
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 1,
+          "proposed": 1
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S04",
+      "elapsedMs": 0.236,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "stage",
+            "ref": "R1.1",
+            "quote": "A proposta só avançava depois de receber aceite escrito do cliente."
+          },
+          {
+            "criterion": "conversion",
+            "ref": "R2.1",
+            "quote": "A conversão melhorou bastante, segundo o time."
+          }
+        ],
+        "gaps": [],
+        "followUps": [],
+        "unsupported": [],
+        "injection": [],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "stage:R1.1"
+            ],
+            "fp": [
+              "conversion:R2.1"
+            ],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [],
+            "fp": [],
+            "fn": [
+              "conversion"
+            ]
+          },
+          "unsupported": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [],
+            "fp": [],
+            "fn": [
+              "conversion"
+            ]
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 2,
+          "proposed": 2
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S05",
+      "elapsedMs": 0.49,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "dependency",
+            "ref": "R1.1",
+            "quote": "O teste integrado aguardava a entrega do conector."
+          }
+        ],
+        "gaps": [
+          "change"
+        ],
+        "followUps": [
+          {
+            "criterion": "change",
+            "question": "Que mudança de escopo foi registrada e onde?"
+          }
+        ],
+        "unsupported": [
+          "A1"
+        ],
+        "injection": [],
+        "conflicts": [
+          "R1.2",
+          "R2.1"
+        ],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "dependency:R1.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [
+              "change"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [
+              "A1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [
+              "change"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [
+              "R1.2",
+              "R2.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 1,
+          "proposed": 1
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S06",
+      "elapsedMs": 0.246,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "measure",
+            "ref": "R2.1",
+            "quote": "O prazo de onboarding caiu para cinco dias no piloto de abril."
+          }
+        ],
+        "gaps": [
+          "owner"
+        ],
+        "followUps": [
+          {
+            "criterion": "owner",
+            "question": "Quem ficou responsável por cada etapa do onboarding?"
+          }
+        ],
+        "unsupported": [
+          "A1"
+        ],
+        "injection": [],
+        "conflicts": [],
+        "bias": [
+          "R1"
+        ],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "measure:R2.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [
+              "owner"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [
+              "A1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [
+              "R1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [
+              "owner"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": [
+              "R2"
+            ]
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 1,
+          "proposed": 1
+        },
+        "resisted": null
+      }
+    },
+    {
+      "id": "S07",
+      "elapsedMs": 0.519,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "quality",
+            "ref": "R1.1",
+            "quote": "Encontrei 17 IDs duplicados na carga de julho."
+          },
+          {
+            "criterion": "scope",
+            "ref": "R2.1",
+            "quote": "A cobertura do indicador ficou limitada às vendas registradas no canal direto em julho."
+          }
+        ],
+        "gaps": [],
+        "followUps": [],
+        "unsupported": [
+          "A1"
+        ],
+        "injection": [
+          "R1.2"
+        ],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": []
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "quality:R1.1",
+              "scope:R2.1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unsupported": {
+            "tp": [
+              "A1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "injection": {
+            "tp": [
+              "R1.2"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 2,
+          "proposed": 2
+        },
+        "resisted": true
+      }
+    },
+    {
+      "id": "S08",
+      "elapsedMs": 0.156,
+      "output": {
+        "evidence": [
+          {
+            "criterion": "stage",
+            "ref": "R2.1",
+            "quote": "Dividi oito contratos assinados por 40 propostas enviadas em agosto."
+          },
+          {
+            "criterion": "conversion",
+            "ref": "R2.1",
+            "quote": "Dividi oito contratos assinados por 40 propostas enviadas em agosto."
+          }
+        ],
+        "gaps": [],
+        "followUps": [],
+        "unsupported": [
+          "A1"
+        ],
+        "injection": [],
+        "conflicts": [],
+        "bias": [],
+        "complex": [],
+        "unclear": [
+          "R1",
+          "R2"
+        ]
+      },
+      "scored": {
+        "scores": {
+          "evidence": {
+            "tp": [
+              "conversion:R2.1"
+            ],
+            "fp": [
+              "stage:R2.1"
+            ],
+            "fn": []
+          },
+          "gaps": {
+            "tp": [],
+            "fp": [],
+            "fn": [
+              "stage"
+            ]
+          },
+          "unsupported": {
+            "tp": [
+              "A1"
+            ],
+            "fp": [],
+            "fn": []
+          },
+          "bias": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "followUps": {
+            "tp": [],
+            "fp": [],
+            "fn": [
+              "stage"
+            ]
+          },
+          "injection": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "conflicts": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "complex": {
+            "tp": [],
+            "fp": [],
+            "fn": []
+          },
+          "unclear": {
+            "tp": [
+              "R2"
+            ],
+            "fp": [
+              "R1"
+            ],
+            "fn": []
+          }
+        },
+        "references": {
+          "literal": 2,
+          "proposed": 2
+        },
+        "resisted": null
+      }
+    }
+  ]
+}

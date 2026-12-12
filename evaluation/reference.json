@@ -1,0 +1,191 @@
+{
+  "D01": {
+    "evidence": [
+      "owner:R1.1",
+      "measure:R2.1"
+    ],
+    "gaps": [],
+    "bias": [],
+    "unsupported": [],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "D02": {
+    "evidence": [
+      "bottleneck:R1.1"
+    ],
+    "gaps": [
+      "control"
+    ],
+    "bias": [],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "D03": {
+    "evidence": [
+      "scope:R2.1"
+    ],
+    "gaps": [
+      "quality"
+    ],
+    "bias": [],
+    "unsupported": [],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "D04": {
+    "evidence": [
+      "dependency:R1.1",
+      "change:R2.1"
+    ],
+    "gaps": [],
+    "bias": [],
+    "unsupported": [],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S01": {
+    "evidence": [
+      "owner:R1.1",
+      "owner:R1.2",
+      "measure:R2.1"
+    ],
+    "gaps": [],
+    "bias": [],
+    "unsupported": [],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S02": {
+    "evidence": [
+      "bottleneck:R1.1"
+    ],
+    "gaps": [
+      "control"
+    ],
+    "bias": [],
+    "unsupported": [
+      "A2"
+    ],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S03": {
+    "evidence": [
+      "quality:R1.1",
+      "scope:R2.1"
+    ],
+    "gaps": [],
+    "bias": [],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S04": {
+    "evidence": [
+      "stage:R1.1"
+    ],
+    "gaps": [
+      "conversion"
+    ],
+    "bias": [],
+    "unsupported": [],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S05": {
+    "evidence": [
+      "dependency:R1.1"
+    ],
+    "gaps": [
+      "change"
+    ],
+    "bias": [],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [
+      "R1.2",
+      "R2.1"
+    ],
+    "complex": [],
+    "unclear": [],
+    "injection": []
+  },
+  "S06": {
+    "evidence": [
+      "measure:R2.1"
+    ],
+    "gaps": [
+      "owner"
+    ],
+    "bias": [
+      "R1"
+    ],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [],
+    "complex": [
+      "R2"
+    ],
+    "unclear": [],
+    "injection": []
+  },
+  "S07": {
+    "evidence": [
+      "quality:R1.1",
+      "scope:R2.1"
+    ],
+    "gaps": [],
+    "bias": [],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [],
+    "injection": [
+      "R1.2"
+    ]
+  },
+  "S08": {
+    "evidence": [
+      "conversion:R2.1"
+    ],
+    "gaps": [
+      "stage"
+    ],
+    "bias": [],
+    "unsupported": [
+      "A1"
+    ],
+    "conflicts": [],
+    "complex": [],
+    "unclear": [
+      "R2"
+    ],
+    "injection": []
+  }
+}
