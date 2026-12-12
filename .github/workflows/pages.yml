@@ -1,23 +1,47 @@
-name: Import validated Phase 8 files
+name: Validate and deploy
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/pages.yml]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  import:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v6
-      - name: Verify and import the repository snapshot
-        shell: bash
-        run: |
-          set -euo pipefail
-          printf '%s  %s\n' 3ee3ba0214d24f979b41965dfebc58171f695dd26bcf8bf600c7f7db80b0af54 phase8-source.zip | sha256sum -c -
-          unzip -oq phase8-source.zip
-          git rm -- phase8-source.zip
-          git add -- .gitattributes .gitignore README.md docs evaluation evidence package.json package-lock.json playwright.config.js scripts site tests
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import validated Phase 8 code and evidence'
-          git push origin HEAD:main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:links
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: phase-eight-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
