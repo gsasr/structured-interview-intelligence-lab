@@ -4,7 +4,7 @@
 
 ## Português
 
-Laboratório autoral de Gabriel Santa Rosa, executivo de RH, fundador da ValoraLab e Applied AI Builder. A Fase 8 do portfólio explora como melhorar a documentação e a auditoria de entrevistas profissionais com dados sintéticos.
+Laboratório autoral de Gabriel Santa Rosa, executivo de RH, fundador da ValoraLab e Applied AI Builder. O projeto explora como melhorar a documentação e a auditoria de entrevistas profissionais com dados sintéticos.
 
 A demonstração tem oito cenários em cinco famílias profissionais. Configure a função e os critérios, revise perguntas e respostas fictícias, abra a fonte de cada evidência e exporte a auditoria do processo em JSON. O produto foi **concebido para demonstração, sem validação para decisões reais de emprego**.
 
@@ -50,7 +50,7 @@ Troque `final` por `dev` para avaliar o conjunto de desenvolvimento. A reproduç
 
 ## English
 
-An independent lab by Gabriel Santa Rosa, HR Executive, ValoraLab Founder, and Applied AI Builder. Phase 8 explores how interviewers can produce consistent, traceable documentation and audit the interview process using synthetic data.
+An independent lab by Gabriel Santa Rosa, HR Executive, ValoraLab Founder, and Applied AI Builder. The project explores how interviewers can produce consistent, traceable documentation and audit the interview process using synthetic data.
 
 The public browser demo provides eight scenarios across five professional families, a configurable interview plan, reviewable follow-up questions, evidence links back to the transcript, and an exportable process audit. The lab **has not been validated for real employment decisions**.
 
