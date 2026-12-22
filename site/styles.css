@@ -1,4 +1,4 @@
-:root{color-scheme:light;--paper:#f6f5f0;--surface:#fffefa;--ink:#172c29;--soft:#52635e;--line:#d7dfd8;--teal:#146454;--pale:#e7f1e9;--hero:#102c2a;--accent:#c5e6b2;--caution:#714316;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+:root{color-scheme:light;--paper:#f5f8fa;--surface:#f5f8fa;--ink:#10233d;--soft:#475e70;--line:#d5e1e5;--teal:#006961;--pale:#e1f7f2;--hero:#0c2038;--accent:#a1ebdc;--caution:#714316;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink)}
 a{color:var(--teal);text-underline-offset:.24em}
@@ -19,12 +19,12 @@ h2,h3{line-height:1.2}
 .mark i:nth-child(2){width:68%}
 .mark i:nth-child(3){width:85%}
 .portfolio{font-size:.88rem;font-weight:650}
-.hero{background-color:var(--hero);background-image:radial-gradient(ellipse at 82% 0%,#24514a 0%,transparent 57%);color:#fffefa}
+.hero{background-color:var(--hero);background-image:radial-gradient(ellipse at 82% 0%,#104657 0%,transparent 57%);color:#f5f8fa}
 .hero-inner{display:grid;grid-template-columns:minmax(0,1fr) 295px;align-items:end;gap:2rem;padding-block:50px 48px}
 .eyebrow,.overline{font-size:.72rem;font-weight:750;letter-spacing:.14em}
 .eyebrow{color:var(--accent);display:flex;align-items:center;gap:9px}
 .eyebrow span,.signal{width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block}
-.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.45rem,5.6vw,5.1rem);line-height:.98;letter-spacing:-.055em;margin-top:17px}
+.hero h1{font-family:inherit;font-weight:720;font-size:clamp(2.45rem,5.6vw,5.1rem);line-height:.98;letter-spacing:-.055em;margin-top:17px}
 .hero-copy{max-width:53ch;font-size:1.035rem;color:#d2e4dc;margin-top:22px}
 .mode{background:#183e38;border:1px solid #52766b;border-radius:14px;padding:20px 22px}
 .mode .overline,.mode a{color:var(--accent)}
@@ -90,3 +90,16 @@ caption{text-align:left;font-weight:700;margin-bottom:6px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:900px){.workspace{grid-template-columns:172px minmax(0,1fr)}.wrap{width:calc(100% - 42px)}.hero-inner{grid-template-columns:minmax(0,1fr) 235px;gap:22px}.step{gap:7px;padding-inline:7px;font-size:.88rem}}
 @media(max-width:650px){.wrap{width:calc(100% - 32px)}.hero-inner,.experiment-inner,.workspace,.grid{grid-template-columns:minmax(0,1fr)}.hero-inner{padding-block:33px 27px}.hero-copy{margin-top:16px}.mode{padding:12px 14px}.mode p:nth-child(2){margin-block:5px 7px}.mast-inner{min-height:55px}.scenario,.footer-inner{align-items:stretch;flex-direction:column}.scenario{gap:12px}.work{padding-block:24px 31px}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.step{min-height:45px}.workspace{gap:12px}.context{margin-bottom:14px}.footer-inner{gap:4px}}
+
+/* Gabriel Santa Rosa | Personal portfolio */
+body { font-family:"Segoe UI",system-ui,sans-serif; font-variant-numeric:tabular-nums; }
+button, input, select, textarea { font-family:inherit; }
+body > header[class] { background:#0c2038; color:#f5f8fa; border-bottom:2px solid #319187; }
+body > header a:not(.button) { color:#f5f8fa; text-underline-offset:.2em; }
+body > header a:not(.button):hover { color:#a1ebdc; }
+body > header :focus-visible { outline:3px solid #a1ebdc; outline-offset:3px; }
+body > header .gs-home { display:inline-flex; align-items:center; gap:.7rem; text-decoration:none; font-size:.95rem; font-weight:650; letter-spacing:0; line-height:1.25; }
+body > header .gs-seal { display:inline-grid; place-items:center; flex:none; width:38px; height:38px; padding:0; background:#0c2038; color:#a1ebdc; border:1px solid #319187; border-radius:8px; font-size:14px; font-weight:750; letter-spacing:.03em; }
+h1,h2 { text-wrap:balance; }
+@media(max-width:480px){body > header .gs-home{font-size:.86rem;gap:.5rem}}
+body > header .portfolio{border-color:#82cbbb}
